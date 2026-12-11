@@ -2,8 +2,9 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Welcome back! Please log in again so we can introduce you to the "
-    "freshly wiped form where your last two hours used to live."
+    "Your session expired while you fetched the 2FA code I demanded. I waited "
+    "through 38 fields, torched your essay on Submit, kept only your zip code, "
+    "and asked if you feel safer."
 )
 
 
